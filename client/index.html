@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Smart Quiz</title>
+</head>
+<body>
+
+<script>
+  const user = localStorage.getItem("currentUser");
+
+  if (user) {
+    window.location.href = "quiz.html";
+  } else {
+    window.location.href = "login.html";
+  }
+</script>
+
+</body>
+</html>

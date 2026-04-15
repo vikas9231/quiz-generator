@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Quiz - Smart Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="quiz-page">
+
+<div class="quiz-app">
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <h2>🚀 Smart Quiz</h2>
+
+    <div class="nav-right">
+      <span id="user-name"></span>
+      <button class="logout-btn" onclick="logout()">Logout</button>
+    </div>
+  </div>
+
+  <!-- Main Card -->
+  <div class="quiz-card">
+
+    <div class="top-bar">
+      <select id="category" class="select-box">
+        <option value="">Select Topic</option>
+        <option value="dbms">DBMS</option>
+        <option value="os">Operating System</option>
+        <option value="python">Python</option>
+        <option value="dsa">DSA</option>
+        <option value="cn">Computer Networks</option>
+        <option value="html">HTML</option>
+        <option value="css">CSS</option>
+        <option value="aptitude">Aptitude</option>
+        <option value="gk">General Knowledge</option>
+      </select>
+
+      <button class="start-btn" onclick="startQuiz()">Start Quiz</button>
+      <button id="clear-btn" class="logout-btn" onclick="clearLeaderboard()">Clear Leaderboard</button>
+    </div>
+
+    <div id="quiz-container"></div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
